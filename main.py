@@ -3,7 +3,6 @@ from validate import ValidInputs
 from patch_validation import patch_input_validate
 from database import get_session
 from models import Todos
-from database import get_session
 from sqlmodel import Session , select , or_
 from fastapi import Depends
 from typing import Optional
